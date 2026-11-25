@@ -1,2 +1,29 @@
-# big-data-bi
-Prácticas del curso de Big Data y Business Intelligence
+# Big Data y Business Intelligence
+ 
+Repositorio de prácticas del curso IFCT0134 de Ironhack.
+ 
+## Sobre mí
+ 
+- **Nombre:**
+- **A qué me dedico:**
+- **Experiencia con datos o programación:**
+- **Qué espero del curso:**
+ 
+## Mi equipo
+ 
+- **Sistema operativo:**
+- **Memoria RAM:**
+ 
+## Big Data con mis palabras
+ 
+**Qué es Big Data:**
+ 
+**Un ejemplo que sí es Big Data, y por qué:**
+ 
+**Un ejemplo que no es Big Data, y por qué:**
+ 
+## Prácticas
+ 
+| Sesión | Práctica | Archivo |
+|---|---|---|
+| 01 | Mi repositorio del curso | Este README |
