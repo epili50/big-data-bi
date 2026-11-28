@@ -4,23 +4,23 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
  
 ## Sobre mí
  
-- **Nombre:**
-- **A qué me dedico:**
-- **Experiencia con datos o programación:**
-- **Qué espero del curso:**
+- **Nombre:**Esteban Piliponsky
+- **A qué me dedico:**Consultor de Gobierno del Dato
+- **Experiencia con datos o programación:**Analista y cintífico de Dato
+- **Qué espero del curso:**Mejorar los conocimiento en Ingenieria de datos
  
 ## Mi equipo
  
-- **Sistema operativo:**
-- **Memoria RAM:**
+- **Sistema operativo:**Windows 11
+- **Memoria RAM:**16 GB
  
 ## Big Data con mis palabras
  
-**Qué es Big Data:**
+**Qué es Big Data:**Una forma de procesar y analizar gran cantidad de datos
  
-**Un ejemplo que sí es Big Data, y por qué:**
+**Un ejemplo que sí es Big Data, y por qué:**Analizar el tráfico en vivo, porque es algo muy rápido y con muchos datos que se deben procesar para mostrar o reutilizar
  
-**Un ejemplo que no es Big Data, y por qué:**
+**Un ejemplo que no es Big Data, y por qué:**Las ventas de un e-comerce cuyo volumen no supere las 100 ventas diarias. Salvo sumando muchos años de ventas, son datos pequeños que se pueden manejar con herramientas más acordes a su tamaño
  
 ## Prácticas
  
