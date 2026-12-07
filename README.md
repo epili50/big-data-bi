@@ -29,3 +29,5 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
 | 01 | Mi repositorio del curso | Este README |
 | 02 | Mi primer notebook | [sesion-02-primer-notebook.ipynb](practicas/sesion-02-primer-notebook.ipynb) |
 | 03 | Tipos de texto | [sesion-03-tipos-de-datos.ipynb](practicas/sesion-03-tipos-de-datos.ipynb) |
+| 04 | Condicionales y bucles | [sesion-04-condicionales-y-bucles.ipynb](practicas/sesion-04-condicionales-y-bucles.ipynb) |
+
